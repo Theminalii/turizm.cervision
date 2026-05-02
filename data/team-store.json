@@ -1,0 +1,233 @@
+{
+  "users": [
+    {
+      "id": "USR-001",
+      "name": "Anar Kərimov",
+      "email": "anar@tourerp.az",
+      "phone": "+994 50 555 1234",
+      "crmSenderEmail": "anar@tourerp.az",
+      "crmWhatsappNumber": "+994 50 555 1234",
+      "role": "admin",
+      "department": "İdarəetmə",
+      "status": "active",
+      "lastLogin": "02 may 2026 at 23:32",
+      "avatar": "/avatars/anar.jpg",
+      "password": "4236"
+    },
+    {
+      "id": "USR-002",
+      "name": "Nigar Əliyeva",
+      "email": "nigar@tourerp.az",
+      "phone": "+994 55 444 5678",
+      "crmSenderEmail": "nigar@tourerp.az",
+      "crmWhatsappNumber": "+994 55 444 5678",
+      "role": "manager",
+      "department": "Satış",
+      "status": "active",
+      "lastLogin": "01 may 2026 at 03:55",
+      "avatar": "/avatars/nigar.jpg",
+      "password": "4236"
+    },
+    {
+      "id": "USR-003",
+      "name": "Elvin Hüseynov",
+      "email": "elvin@tourerp.az",
+      "phone": "+994 70 333 9876",
+      "crmSenderEmail": "elvin@tourerp.az",
+      "crmWhatsappNumber": "+994 70 333 9876",
+      "role": "agent",
+      "department": "Satış",
+      "status": "active",
+      "lastLogin": "15 May 2024 09:45",
+      "avatar": "/avatars/elvin.jpg",
+      "password": "4236"
+    },
+    {
+      "id": "USR-004",
+      "name": "Leyla Məmmədova",
+      "email": "leyla@tourerp.az",
+      "phone": "+994 77 222 4567",
+      "crmSenderEmail": "leyla@tourerp.az",
+      "crmWhatsappNumber": "+994 77 222 4567",
+      "role": "agent",
+      "department": "Əməliyyatlar",
+      "status": "inactive",
+      "lastLogin": "14 May 2024 16:20",
+      "avatar": "/avatars/leyla.jpg",
+      "password": "Agent123!"
+    },
+    {
+      "id": "USR-005",
+      "name": "Vüsal İsmayılov",
+      "email": "vusal@tourerp.az",
+      "phone": "+994 51 666 7890",
+      "crmSenderEmail": "vusal@tourerp.az",
+      "crmWhatsappNumber": "+994 51 666 7890",
+      "role": "accountant",
+      "department": "Maliyyə",
+      "status": "inactive",
+      "lastLogin": "10 May 2024 11:00",
+      "avatar": "/avatars/vusal.jpg",
+      "password": "Finance123!"
+    }
+  ],
+  "taskReceipts": {
+    "1": [
+      {
+        "userId": "USR-001",
+        "seenAt": "2026-04-30T23:56:08.563Z",
+        "approvedAt": "2026-04-30T23:56:20.138Z",
+        "readyAt": "2026-04-30T23:57:28.851Z"
+      },
+      {
+        "userId": "USR-002",
+        "seenAt": null,
+        "approvedAt": null,
+        "readyAt": null
+      },
+      {
+        "userId": "USR-003",
+        "seenAt": null,
+        "approvedAt": null,
+        "readyAt": null
+      },
+      {
+        "userId": "USR-004",
+        "seenAt": null,
+        "approvedAt": null,
+        "readyAt": null
+      }
+    ],
+    "2": [
+      {
+        "userId": "USR-001",
+        "seenAt": null,
+        "approvedAt": "2026-05-01T11:56:04.978Z",
+        "readyAt": "2026-05-01T11:58:04.674Z"
+      },
+      {
+        "userId": "USR-002",
+        "seenAt": null,
+        "approvedAt": null,
+        "readyAt": null
+      },
+      {
+        "userId": "USR-003",
+        "seenAt": null,
+        "approvedAt": null,
+        "readyAt": null
+      },
+      {
+        "userId": "USR-004",
+        "seenAt": null,
+        "approvedAt": null,
+        "readyAt": null
+      }
+    ]
+  },
+  "taskActivities": {
+    "1": [
+      {
+        "id": "1-1777593448851-9vgjm",
+        "taskId": 1,
+        "type": "ready",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Anar Kərimov işi hazır olaraq işarələdi",
+        "createdAt": "2026-04-30T23:57:28.851Z"
+      },
+      {
+        "id": "1-1777593438084-ejt2s",
+        "taskId": 1,
+        "type": "ready",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Anar Kərimov işi hazır olaraq işarələdi",
+        "createdAt": "2026-04-30T23:57:18.084Z"
+      },
+      {
+        "id": "1-1777593380138-473rk",
+        "taskId": 1,
+        "type": "approved",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Anar Kərimov tapşırığı təsdiqlədi",
+        "createdAt": "2026-04-30T23:56:20.138Z"
+      },
+      {
+        "id": "1-1777593368563-tabrm",
+        "taskId": 1,
+        "type": "seen",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Anar Kərimov tapşırığı oxudu",
+        "createdAt": "2026-04-30T23:56:08.563Z"
+      },
+      {
+        "id": "1-1777593315793-6z878",
+        "taskId": 1,
+        "type": "assigned",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Nigar Əliyeva üzərinə yenidən təyin edildi",
+        "createdAt": "2026-04-30T23:55:15.793Z"
+      }
+    ],
+    "2": [
+      {
+        "id": "2-1777636684674-qyxt3",
+        "taskId": 2,
+        "type": "ready",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Anar Kərimov işi hazır olaraq işarələdi",
+        "createdAt": "2026-05-01T11:58:04.674Z"
+      },
+      {
+        "id": "2-1777636682878-4d2oa",
+        "taskId": 2,
+        "type": "ready",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Anar Kərimov işi hazır olaraq işarələdi",
+        "createdAt": "2026-05-01T11:58:02.878Z"
+      },
+      {
+        "id": "2-1777636564978-kbia6",
+        "taskId": 2,
+        "type": "approved",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Anar Kərimov tapşırığı təsdiqlədi",
+        "createdAt": "2026-05-01T11:56:04.978Z"
+      },
+      {
+        "id": "2-1777636514941-s1ukz",
+        "taskId": 2,
+        "type": "assigned",
+        "actorId": "USR-001",
+        "actorName": "Anar Kərimov",
+        "note": "Leyla Məmmədova üzərinə yenidən təyin edildi",
+        "createdAt": "2026-05-01T11:55:14.941Z"
+      }
+    ]
+  },
+  "chatMessages": [
+    {
+      "id": "1777589494216-hub27",
+      "conversationId": "USR-001__USR-002",
+      "fromUserId": "USR-001",
+      "toUserId": "USR-002",
+      "message": "Salam",
+      "createdAt": "2026-04-30T22:51:34.216Z"
+    },
+    {
+      "id": "1777593183465-lhm8c",
+      "conversationId": "USR-001__USR-002",
+      "fromUserId": "USR-002",
+      "toUserId": "USR-001",
+      "message": "salam necesiz",
+      "createdAt": "2026-04-30T23:53:03.465Z"
+    }
+  ]
+}

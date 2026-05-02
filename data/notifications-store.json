@@ -1,0 +1,80 @@
+{
+  "notifications": [],
+  "notificationSettings": [
+    {
+      "category": "Rezervasiyalar",
+      "settings": [
+        {
+          "id": "new_booking",
+          "label": "Yeni rezervasiya",
+          "enabled": true
+        },
+        {
+          "id": "booking_cancelled",
+          "label": "Rezervasiya ləğvi",
+          "enabled": true
+        },
+        {
+          "id": "booking_modified",
+          "label": "Rezervasiya dəyişikliyi",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "category": "Ödənişlər",
+      "settings": [
+        {
+          "id": "payment_received",
+          "label": "Ödəniş alındı",
+          "enabled": true
+        },
+        {
+          "id": "payment_due",
+          "label": "Ödəniş vaxtı yaxınlaşır",
+          "enabled": true
+        },
+        {
+          "id": "payment_overdue",
+          "label": "Gecikmiş ödəniş",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "category": "Müştərilər",
+      "settings": [
+        {
+          "id": "new_customer",
+          "label": "Yeni müştəri",
+          "enabled": true
+        },
+        {
+          "id": "customer_feedback",
+          "label": "Müştəri rəyi",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "category": "Sistem",
+      "settings": [
+        {
+          "id": "credit_warning",
+          "label": "Kredit limiti xəbərdarlığı",
+          "enabled": true
+        },
+        {
+          "id": "document_ready",
+          "label": "Sənəd hazırdır",
+          "enabled": true
+        },
+        {
+          "id": "ai_insights",
+          "label": "AI tövsiyələri",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

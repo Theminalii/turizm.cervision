@@ -1,0 +1,957 @@
+{
+  "meta": {
+    "nextCustomerId": 14,
+    "nextPackageId": 5,
+    "nextBookingId": 6,
+    "nextPassengerId": 6,
+    "nextQuoteId": 4,
+    "nextInvoiceId": 2,
+    "nextPaymentId": 3,
+    "nextExpenseId": 1,
+    "nextSupplierId": 9,
+    "nextSupplierContractId": 8,
+    "nextSupplierRateId": 7,
+    "nextTaskId": 3,
+    "nextVisaId": 2,
+    "nextDocumentId": 3
+  },
+  "customers": [
+    {
+      "id": 1,
+      "name": "Əli Həsənov",
+      "email": "ali.hasanov@email.com",
+      "phone": "+994 50 123 45 67",
+      "passport_number": "AZE123456",
+      "birth_date": "1988-03-15",
+      "address": "Bakı, Azərbaycan",
+      "status": "active",
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:30:30.248Z"
+    },
+    {
+      "id": 2,
+      "name": "Leyla Məmmədova",
+      "email": "leyla.m@email.com",
+      "phone": "+994 55 234 56 78",
+      "passport_number": "AZE234567",
+      "birth_date": "1991-06-22",
+      "address": "Bakı, Azərbaycan",
+      "status": "active",
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:30:30.248Z"
+    },
+    {
+      "id": 3,
+      "name": "Orxan Quliyev",
+      "email": "orxan.q@email.com",
+      "phone": "+994 70 345 67 89",
+      "passport_number": "AZE345678",
+      "birth_date": "1986-11-05",
+      "address": "Sumqayıt, Azərbaycan",
+      "status": "active",
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:30:30.248Z"
+    },
+    {
+      "id": 4,
+      "name": "Nigar Əliyeva",
+      "email": "nigar.a@email.com",
+      "phone": "+994 51 456 78 90",
+      "passport_number": "AZE456789",
+      "birth_date": "1993-09-09",
+      "address": "Gəncə, Azərbaycan",
+      "status": "active",
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:30:30.248Z"
+    },
+    {
+      "id": 6,
+      "name": "AzərTur MMC",
+      "email": "info@azertur.az",
+      "phone": "+994 12 498 00 00",
+      "passport_number": null,
+      "birth_date": null,
+      "address": "",
+      "status": "active",
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:59:51.381Z"
+    },
+    {
+      "id": 9,
+      "name": "Emin Cumaliyev",
+      "email": "emin.cumaliyev5@gmail.com",
+      "phone": "0773544545",
+      "passport_number": "AA2252749",
+      "birth_date": "2005-01-21",
+      "address": "BAKI",
+      "status": "active",
+      "created_at": "2026-04-30T19:47:55.940Z",
+      "updated_at": "2026-04-30T20:06:26.247Z"
+    },
+    {
+      "id": 10,
+      "name": "Elmir Cumaliyev",
+      "email": "emin.cumaliyev2@gmail.com",
+      "phone": "010 516 43 52",
+      "passport_number": null,
+      "birth_date": null,
+      "address": "Gence",
+      "status": "active",
+      "created_at": "2026-04-30T19:52:36.643Z",
+      "updated_at": "2026-04-30T19:52:36.643Z"
+    },
+    {
+      "id": 11,
+      "name": "Emin Ali",
+      "email": "emin.cumaliyev5@gmail.com",
+      "phone": "+994773544545",
+      "passport_number": "AA2252749",
+      "birth_date": "2005-02-21",
+      "address": "nkdfada",
+      "status": "active",
+      "created_at": "2026-05-01T11:34:40.358Z",
+      "updated_at": "2026-05-01T12:05:26.609Z"
+    },
+    {
+      "id": 12,
+      "name": "Orxan Zeynallio",
+      "email": "theminali358@gmail.com",
+      "phone": "0105164352",
+      "passport_number": null,
+      "birth_date": null,
+      "address": "Qebele",
+      "status": "inactive",
+      "created_at": "2026-05-01T12:24:45.351Z",
+      "updated_at": "2026-05-01T22:01:38.305Z"
+    },
+    {
+      "id": 13,
+      "name": "Ramiz Memmedli",
+      "email": "ramiz@gmail.com",
+      "phone": "010 516 43 44",
+      "passport_number": "AA2252749",
+      "birth_date": "2005-01-21",
+      "address": "YOXLAMA",
+      "status": "active",
+      "created_at": "2026-05-01T22:05:57.406Z",
+      "updated_at": "2026-05-01T22:05:57.406Z"
+    }
+  ],
+  "packages": [
+    {
+      "id": 1,
+      "name": "İstanbul Klassik 4 Gecə",
+      "description": "İstanbul şəhər turu, uçuş və otel daxil paket",
+      "destination": "İstanbul, Türkiyə",
+      "duration_nights": 4,
+      "min_people": 1,
+      "max_people": 6,
+      "total_cost": 980,
+      "total_price": 1450,
+      "items": [
+        {
+          "id": "1",
+          "type": "flight",
+          "title": "Bakı - İstanbul Uçuşu",
+          "description": "Gediş-dönüş, ekonom sinif",
+          "cost": 350,
+          "price": 450
+        },
+        {
+          "id": "2",
+          "type": "hotel",
+          "title": "Hilton Istanbul",
+          "description": "4 gecə, 2 nəfərlik otaq",
+          "cost": 550,
+          "price": 820
+        },
+        {
+          "id": "3",
+          "type": "transfer",
+          "title": "Hava limanı transferi",
+          "description": "Gediş-dönüş transfer",
+          "cost": 80,
+          "price": 180
+        }
+      ],
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:30:30.248Z"
+    },
+    {
+      "id": 2,
+      "name": "Dubai Premium 5 Gecə",
+      "description": "Dubai premium paket, otel və şəhər turu ilə",
+      "destination": "Dubai, BƏƏ",
+      "duration_nights": 5,
+      "min_people": 1,
+      "max_people": 4,
+      "total_cost": 2050,
+      "total_price": 2890,
+      "items": [
+        {
+          "id": "1",
+          "type": "flight",
+          "title": "Bakı - Dubai Uçuşu",
+          "description": "Gediş-dönüş",
+          "cost": 680,
+          "price": 890
+        },
+        {
+          "id": "2",
+          "type": "hotel",
+          "title": "JW Marriott Dubai",
+          "description": "5 gecə, deluxe otaq",
+          "cost": 1220,
+          "price": 1580
+        },
+        {
+          "id": "3",
+          "type": "activity",
+          "title": "Şəhər turu",
+          "description": "Dubai city tour",
+          "cost": 150,
+          "price": 420
+        }
+      ],
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:30:30.248Z"
+    },
+    {
+      "id": 3,
+      "name": "Antalya All Inclusive 7 Gecə",
+      "description": "Ailə üçün all inclusive yay tətili",
+      "destination": "Antalya, Türkiyə",
+      "duration_nights": 7,
+      "min_people": 2,
+      "max_people": 8,
+      "total_cost": 1550,
+      "total_price": 2150,
+      "items": [
+        {
+          "id": "1",
+          "type": "flight",
+          "title": "Bakı - Antalya Uçuşu",
+          "description": "Gediş-dönüş",
+          "cost": 500,
+          "price": 650
+        },
+        {
+          "id": "2",
+          "type": "hotel",
+          "title": "Rixos Premium",
+          "description": "7 gecə, all inclusive",
+          "cost": 970,
+          "price": 1250
+        },
+        {
+          "id": "3",
+          "type": "transfer",
+          "title": "Airport shuttle",
+          "description": "Qrup transferi",
+          "cost": 80,
+          "price": 250
+        }
+      ],
+      "created_at": "2026-04-30T14:30:30.248Z",
+      "updated_at": "2026-04-30T14:30:30.248Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 2,
+      "booking_number": "BK-2026-043251",
+      "customer_id": 11,
+      "package_id": null,
+      "service_type": "hotel",
+      "destination": "Baki",
+      "booking_date": "2026-05-07",
+      "amount": 3000,
+      "status": "pending",
+      "metadata": {
+        "pricing": {
+          "cost_amount": 2000,
+          "sale_amount": 3000
+        },
+        "customer_snapshot": {
+          "id": 11,
+          "name": "Emin Ali",
+          "email": "emin.cumaliyev5@gmail.com",
+          "phone": "0773544545",
+          "passport_number": "AA2252749",
+          "birth_date": "2005-02-21",
+          "address": "nkdfada"
+        },
+        "package_snapshot": null,
+        "service_details": {
+          "flightOrigin": "",
+          "flightAirline": "",
+          "flightCabinClass": "Ekonom",
+          "flightNumber": "",
+          "hotelName": "Hilton",
+          "hotelCity": "Baki",
+          "hotelRoomType": "family",
+          "hotelMealPlan": "ai",
+          "hotelRoomCount": 2,
+          "transferPickup": "",
+          "transferDropoff": "",
+          "transferVehicleType": "sedan",
+          "transferDate": "",
+          "transferTime": "",
+          "tourPackage": "İstanbul - 7 gecə",
+          "tourStartDate": "",
+          "tourNotes": "",
+          "returnDate": "2026-05-14"
+        }
+      },
+      "created_at": "2026-05-01T12:04:03.251Z",
+      "updated_at": "2026-05-01T12:04:03.251Z"
+    },
+    {
+      "id": 3,
+      "booking_number": "BK-2026-098453",
+      "customer_id": 11,
+      "package_id": null,
+      "service_type": "hotel",
+      "destination": "Gence",
+      "booking_date": "2026-05-15",
+      "amount": 700,
+      "status": "confirmed",
+      "metadata": {
+        "pricing": {
+          "cost_amount": 300,
+          "sale_amount": 700
+        },
+        "customer_snapshot": {
+          "id": 11,
+          "name": "Emin Ali",
+          "email": "emin.cumaliyev5@gmail.com",
+          "phone": "+994773544545",
+          "passport_number": "AA2252749",
+          "birth_date": "2005-02-21",
+          "address": "nkdfada"
+        },
+        "package_snapshot": null,
+        "service_details": {
+          "flightOrigin": "",
+          "flightAirline": "",
+          "flightCabinClass": "Ekonom",
+          "flightNumber": "",
+          "hotelName": "AY ulduz",
+          "hotelCity": "Gence",
+          "hotelRoomType": "double",
+          "hotelMealPlan": "uai",
+          "hotelRoomCount": 2,
+          "transferPickup": "",
+          "transferDropoff": "",
+          "transferVehicleType": "sedan",
+          "transferDate": "",
+          "transferTime": "",
+          "tourPackage": "İstanbul - 7 gecə",
+          "tourStartDate": "",
+          "tourNotes": "",
+          "returnDate": "2026-05-22"
+        }
+      },
+      "created_at": "2026-05-01T12:04:58.453Z",
+      "updated_at": "2026-05-01T12:05:26.609Z"
+    },
+    {
+      "id": 4,
+      "booking_number": "BK-2026-898305",
+      "customer_id": 12,
+      "package_id": null,
+      "service_type": "flight",
+      "destination": "İstanbul (IST)",
+      "booking_date": "2026-05-02",
+      "amount": 1000,
+      "status": "pending",
+      "metadata": {
+        "pricing": {
+          "cost_amount": 500,
+          "sale_amount": 1000
+        },
+        "customer_snapshot": {
+          "id": 12,
+          "name": "Orxan Zeynallio",
+          "email": "theminali358@gmail.com",
+          "phone": "0105164352",
+          "passport_number": null,
+          "birth_date": null,
+          "address": "Qebele"
+        },
+        "package_snapshot": null,
+        "service_details": {
+          "flightOrigin": "Bakı (GYD)",
+          "flightAirline": "Turkish Airlines",
+          "flightCabinClass": "Ekonom",
+          "flightNumber": "TK1234",
+          "hotelName": "",
+          "hotelCity": "",
+          "hotelRoomType": "single",
+          "hotelMealPlan": "bb",
+          "hotelRoomCount": 1,
+          "transferPickup": "",
+          "transferDropoff": "",
+          "transferVehicleType": "sedan",
+          "transferDate": "",
+          "transferTime": "",
+          "tourPackage": "İstanbul - 7 gecə",
+          "tourStartDate": "",
+          "tourNotes": "",
+          "returnDate": "2026-05-09"
+        },
+        "service_segments": [
+          {
+            "id": "1777672694020-hhl5ro",
+            "type": "flight",
+            "title": "GYD-IST",
+            "description": "",
+            "origin": "BAKI",
+            "destination": "ISTANBUL",
+            "start_date": "2026-05-02",
+            "end_date": "2026-05-06",
+            "supplier": "AZAL AIRLINES",
+            "quantity": 1,
+            "cost": 500,
+            "price": 1000
+          }
+        ],
+        "generated_agreement": {
+          "fileName": "BK-2026-898305-muqavile.txt",
+          "contentType": "text/plain;charset=utf-8",
+          "template": "Müqavilə № {{booking_number}}\nMüştəri: {{customer_name}}\nTelefon: {{customer_phone}}\nE-poçt: {{customer_email}}\nPasport: {{customer_passport}}\nDestinasiya: {{destination}}\nPaket: {{package_name}}\nTarix: {{booking_date}}\nMəbləğ: {{amount}} AZN\nSərnişinlər:\n{{passengers}}\nTərtib tarixi: {{today}}",
+          "content": "Müqavilə № BK-2026-898305\nMüştəri: Orxan Zeynallio\nTelefon: 0105164352\nE-poçt: theminali358@gmail.com\nPasport: \nDestinasiya: İstanbul (IST)\nPaket: \nTarix: 2026-05-02\nMəbləğ: 1.000 AZN\nSərnişinlər:\n1. ORXAN / AA2252749 / 2005-01-21\nTərtib tarixi: 02.05.2026",
+          "generatedAt": "2026-05-01T22:01:38.320Z"
+        }
+      },
+      "created_at": "2026-05-01T22:01:38.305Z",
+      "updated_at": "2026-05-01T22:01:38.305Z"
+    },
+    {
+      "id": 5,
+      "booking_number": "BK-2026-157406",
+      "customer_id": 13,
+      "package_id": null,
+      "service_type": "flight",
+      "destination": "Antalya (AYT)",
+      "booking_date": "2026-05-03",
+      "amount": 600,
+      "status": "pending",
+      "metadata": {
+        "pricing": {
+          "cost_amount": 240,
+          "sale_amount": 600
+        },
+        "customer_snapshot": {
+          "id": 13,
+          "name": "Ramiz Memmedli",
+          "email": "ramiz@gmail.com",
+          "phone": "010 516 43 44",
+          "passport_number": "AA2252749",
+          "birth_date": "2005-01-21",
+          "address": "YOXLAMA"
+        },
+        "package_snapshot": null,
+        "service_details": {
+          "flightOrigin": "Bakı (GYD)",
+          "flightAirline": "AZAL",
+          "flightCabinClass": "Biznes",
+          "flightNumber": "TK1234",
+          "hotelName": "",
+          "hotelCity": "",
+          "hotelRoomType": "single",
+          "hotelMealPlan": "bb",
+          "hotelRoomCount": 1,
+          "transferPickup": "",
+          "transferDropoff": "",
+          "transferVehicleType": "sedan",
+          "transferDate": "",
+          "transferTime": "",
+          "tourPackage": "İstanbul - 7 gecə",
+          "tourStartDate": "",
+          "tourNotes": "",
+          "returnDate": "2026-05-08"
+        },
+        "service_segments": [
+          {
+            "id": "1777673025208-qniovf",
+            "type": "flight",
+            "title": "SIGORTA",
+            "description": "",
+            "origin": "SHOP",
+            "destination": "OTEL",
+            "start_date": "20026-05-03",
+            "end_date": "20026-05-08",
+            "supplier": "PASHA",
+            "quantity": 2,
+            "cost": 120,
+            "price": 300
+          }
+        ],
+        "generated_agreement": {
+          "fileName": "BK-2026-157406-muqavile.txt",
+          "contentType": "text/plain;charset=utf-8",
+          "template": "Müqavilə № {{booking_number}}\nMüştəri: {{customer_name}}\nTelefon: {{customer_phone}}\nE-poçt: {{customer_email}}\nPasport: {{customer_passport}}\nDestinasiya: {{destination}}\nPaket: {{package_name}}\nTarix: {{booking_date}}\nMəbləğ: {{amount}} AZN\nSərnişinlər:\n{{passengers}}\nTərtib tarixi: {{today}}",
+          "content": "Müqavilə № BK-2026-157406\nMüştəri: Ramiz Memmedli\nTelefon: 010 516 43 44\nE-poçt: ramiz@gmail.com\nPasport: AA2252749\nDestinasiya: Antalya (AYT)\nPaket: \nTarix: 2026-05-03\nMəbləğ: 600 AZN\nSərnişinlər:\n1. RAMIZ MEMMEDLI / AA4318941 / 2004-03-01\nTərtib tarixi: 02.05.2026",
+          "generatedAt": "2026-05-01T22:05:57.449Z"
+        }
+      },
+      "created_at": "2026-05-01T22:05:57.406Z",
+      "updated_at": "2026-05-01T22:05:57.406Z"
+    }
+  ],
+  "passengers": [
+    {
+      "id": 1,
+      "booking_id": 2,
+      "name": "Elmir cumalioyev",
+      "passport_number": "AA4312890",
+      "birth_date": "2005-02-01",
+      "created_at": "2026-05-01T12:04:03.251Z",
+      "updated_at": "2026-05-01T12:04:03.251Z"
+    },
+    {
+      "id": 3,
+      "booking_id": 3,
+      "name": "Emin Ali",
+      "passport_number": "AA3289412",
+      "birth_date": "2004-01-21",
+      "created_at": "2026-05-01T12:05:26.609Z",
+      "updated_at": "2026-05-01T12:05:26.609Z"
+    },
+    {
+      "id": 4,
+      "booking_id": 4,
+      "name": "ORXAN",
+      "passport_number": "AA2252749",
+      "birth_date": "2005-01-21",
+      "created_at": "2026-05-01T22:01:38.305Z",
+      "updated_at": "2026-05-01T22:01:38.305Z"
+    },
+    {
+      "id": 5,
+      "booking_id": 5,
+      "name": "RAMIZ MEMMEDLI",
+      "passport_number": "AA4318941",
+      "birth_date": "2004-03-01",
+      "created_at": "2026-05-01T22:05:57.406Z",
+      "updated_at": "2026-05-01T22:05:57.406Z"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q-2026-001",
+      "customer": "Elmir Cumaliyev",
+      "title": "slug",
+      "items": 1,
+      "amount": 500,
+      "validUntil": "2026-05-07",
+      "status": "sent",
+      "createdAt": "2026-04-30",
+      "customerId": 10,
+      "customerEmail": "emin.cumaliyev2@gmail.com",
+      "customerGmail": "emin.cumaliyev2@gmail.com",
+      "packageId": null,
+      "packageName": null,
+      "message": "Hörmətli Elmir Cumaliyev, slug təklifiniz hazırdır. Məbləğ: 500 AZN. Etibarlılıq tarixi: 2026-05-07.",
+      "lastSentAt": "2026-05-02T00:47:53.689Z",
+      "lastSentStatus": "prepared:gmail"
+    },
+    {
+      "id": "Q-2026-002",
+      "customer": "Emin Cumaliyev",
+      "title": "Dubai Premium 5 Gecə təklifi",
+      "items": 3,
+      "amount": 2890,
+      "validUntil": "2026-05-07",
+      "status": "sent",
+      "createdAt": "2026-04-30",
+      "customerId": 9,
+      "customerEmail": "emin.cumaliyev1@gmail.com",
+      "customerGmail": "emin.cumaliyev1@gmail.com",
+      "packageId": 2,
+      "packageName": "Dubai Premium 5 Gecə",
+      "message": "Hörmətli Emin Cumaliyev, Dubai Premium 5 Gecə təklifi təklifiniz hazırdır. Paket: Dubai Premium 5 Gecə. Məbləğ: 2.890 AZN. Etibarlılıq tarixi: 2026-05-07.",
+      "lastSentAt": "2026-05-02T00:47:53.683Z",
+      "lastSentStatus": "prepared:gmail",
+      "customerPhone": null
+    },
+    {
+      "id": "Q-2026-003",
+      "customer": "Ramiz Memmedli",
+      "title": "Antalya All Inclusive 7 Gecə təklifi",
+      "items": 3,
+      "amount": 2150,
+      "validUntil": "2026-05-08",
+      "status": "sent",
+      "createdAt": "2026-05-01",
+      "customerId": 13,
+      "customerEmail": "emin.cumaliyev753@gmail.com",
+      "customerGmail": "emin.cumaliyev753@gmail.com",
+      "customerPhone": "+994704021472",
+      "packageId": 3,
+      "packageName": "Antalya All Inclusive 7 Gecə",
+      "message": "Hörmətli Ramiz Memmedli, Antalya All Inclusive 7 Gecə təklifi təklifiniz hazırdır. Paket: Antalya All Inclusive 7 Gecə. Məbləğ: 2.150 AZN. Etibarlılıq tarixi: 2026-05-08.",
+      "lastSentAt": "2026-05-02T00:47:53.678Z",
+      "lastSentStatus": "prepared:gmail"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-2026-001",
+      "customer": "Emin Ali",
+      "booking": "BK-2026-098453",
+      "amount": 2100,
+      "paid": 2100,
+      "dueDate": "2026-05-02",
+      "status": "paid",
+      "createdAt": "2026-05-01"
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAY-001",
+      "invoice": "INV-2026-001",
+      "customer": "Emin Ali",
+      "amount": 200,
+      "method": "card",
+      "type": "income",
+      "status": "completed",
+      "date": "2026-05-01T17:08:00.000Z"
+    },
+    {
+      "id": "PAY-002",
+      "invoice": "INV-2026-001",
+      "customer": "Emin Ali",
+      "amount": 1900,
+      "method": "card",
+      "type": "income",
+      "status": "completed",
+      "date": "2026-05-01T17:08:00.000Z"
+    }
+  ],
+  "expenses": [],
+  "currencyRates": [
+    {
+      "id": "AZN",
+      "code": "AZN",
+      "name": "Azərbaycan Manatı",
+      "symbol": "₼",
+      "rateToAZN": 1,
+      "inverseRate": 1,
+      "updatedAt": "2026-04-30T22:37:49.682Z",
+      "source": "seeded"
+    },
+    {
+      "id": "USD",
+      "code": "USD",
+      "name": "ABŞ Dolları",
+      "symbol": "$",
+      "rateToAZN": 1.7,
+      "inverseRate": 0.588235,
+      "updatedAt": "2026-04-30T22:37:49.682Z",
+      "source": "seeded"
+    },
+    {
+      "id": "EUR",
+      "code": "EUR",
+      "name": "Avro",
+      "symbol": "€",
+      "rateToAZN": 1.84,
+      "inverseRate": 0.543478,
+      "updatedAt": "2026-04-30T22:37:49.682Z",
+      "source": "seeded"
+    },
+    {
+      "id": "GEL",
+      "code": "GEL",
+      "name": "Gürcü Larisi",
+      "symbol": "₾",
+      "rateToAZN": 0.62,
+      "inverseRate": 1.612903,
+      "updatedAt": "2026-04-30T22:37:49.682Z",
+      "source": "seeded"
+    },
+    {
+      "id": "TRY",
+      "code": "TRY",
+      "name": "Türk Lirəsi",
+      "symbol": "₺",
+      "rateToAZN": 0.052,
+      "inverseRate": 19.230769,
+      "updatedAt": "2026-04-30T22:37:49.682Z",
+      "source": "seeded"
+    },
+    {
+      "id": "SAR",
+      "code": "SAR",
+      "name": "Səudiyyə Riyalı",
+      "symbol": "SAR",
+      "rateToAZN": 0.453,
+      "inverseRate": 2.207506,
+      "updatedAt": "2026-04-30T22:37:49.682Z",
+      "source": "seeded"
+    },
+    {
+      "id": "GBP",
+      "code": "GBP",
+      "name": "İngilis Funtu",
+      "symbol": "£",
+      "rateToAZN": 2.15,
+      "inverseRate": 0.465116,
+      "updatedAt": "2026-04-30T22:37:49.682Z",
+      "source": "seeded"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "SUP-001",
+      "name": "Turkish Airlines",
+      "type": "airline",
+      "country": "Türkiyə",
+      "email": "partners@thy.com",
+      "phone": "+90 212 444 0 849",
+      "rating": 4.8,
+      "activeContracts": 3,
+      "totalBookings": 245,
+      "status": "active"
+    },
+    {
+      "id": "SUP-002",
+      "name": "Hilton Hotels",
+      "type": "hotel",
+      "country": "Beynəlxalq",
+      "email": "corporate@hilton.com",
+      "phone": "+1 800 445 8667",
+      "rating": 4.9,
+      "activeContracts": 5,
+      "totalBookings": 189,
+      "status": "active"
+    },
+    {
+      "id": "SUP-003",
+      "name": "AZAL",
+      "type": "airline",
+      "country": "Azərbaycan",
+      "email": "corporate@azal.az",
+      "phone": "+994 12 598 88 88",
+      "rating": 4.5,
+      "activeContracts": 2,
+      "totalBookings": 412,
+      "status": "active"
+    },
+    {
+      "id": "SUP-004",
+      "name": "Emirates",
+      "type": "airline",
+      "country": "BƏƏ",
+      "email": "travel.agents@emirates.com",
+      "phone": "+971 4 214 4444",
+      "rating": 4.9,
+      "activeContracts": 2,
+      "totalBookings": 156,
+      "status": "active"
+    },
+    {
+      "id": "SUP-005",
+      "name": "Rixos Hotels",
+      "type": "hotel",
+      "country": "Türkiyə",
+      "email": "reservations@rixos.com",
+      "phone": "+90 242 310 41 41",
+      "rating": 4.7,
+      "activeContracts": 4,
+      "totalBookings": 98,
+      "status": "active"
+    },
+    {
+      "id": "SUP-006",
+      "name": "Pegasus Airlines",
+      "type": "airline",
+      "country": "Türkiyə",
+      "email": "corporate@flypgs.com",
+      "phone": "+90 850 250 87 87",
+      "rating": 4.2,
+      "activeContracts": 1,
+      "totalBookings": 178,
+      "status": "inactive"
+    },
+    {
+      "id": "SUP-007",
+      "name": "TransCaucasus Transfer",
+      "type": "transfer",
+      "country": "Gürcüstan",
+      "email": "info@tctransfer.ge",
+      "phone": "+995 32 225 00 00",
+      "rating": 4.4,
+      "activeContracts": 1,
+      "totalBookings": 67,
+      "status": "active"
+    }
+  ],
+  "supplierContracts": [
+    {
+      "id": "CTR-001",
+      "supplier": "Turkish Airlines",
+      "title": "2024 Kommissiya Müqaviləsi",
+      "type": "commission",
+      "startDate": "2024-01-01",
+      "endDate": "2024-12-31",
+      "value": 50000,
+      "commission": 8,
+      "status": "active"
+    },
+    {
+      "id": "CTR-002",
+      "supplier": "Hilton Hotels",
+      "title": "Korporativ Tariflər 2024",
+      "type": "rate",
+      "startDate": "2024-01-01",
+      "endDate": "2024-06-30",
+      "value": 120000,
+      "commission": 12,
+      "status": "active"
+    },
+    {
+      "id": "CTR-003",
+      "supplier": "AZAL",
+      "title": "Agent Müqaviləsi",
+      "type": "agent",
+      "startDate": "2023-07-01",
+      "endDate": "2024-06-30",
+      "value": 85000,
+      "commission": 7,
+      "status": "expiring"
+    },
+    {
+      "id": "CTR-004",
+      "supplier": "Rixos Hotels",
+      "title": "Yay Sezonu 2024",
+      "type": "seasonal",
+      "startDate": "2024-05-01",
+      "endDate": "2024-09-30",
+      "value": 200000,
+      "commission": 15,
+      "status": "pending"
+    },
+    {
+      "id": "CTR-005",
+      "supplier": "Emirates",
+      "title": "Premium Partner",
+      "type": "commission",
+      "startDate": "2024-01-01",
+      "endDate": "2025-12-31",
+      "value": 180000,
+      "commission": 10,
+      "status": "active"
+    },
+    {
+      "id": "CTR-006",
+      "supplier": "Pegasus Airlines",
+      "title": "Köhnə Müqavilə",
+      "type": "commission",
+      "startDate": "2023-01-01",
+      "endDate": "2023-12-31",
+      "value": 35000,
+      "commission": 5,
+      "status": "expired"
+    }
+  ],
+  "supplierRates": [
+    {
+      "id": 1,
+      "hotel": "Hilton Istanbul",
+      "roomType": "Standard",
+      "season": "Yüksək Sezon",
+      "ourRate": 180,
+      "competitor1": 195,
+      "competitor2": 188,
+      "competitor3": 192,
+      "commission": 12
+    },
+    {
+      "id": 2,
+      "hotel": "Hilton Istanbul",
+      "roomType": "Deluxe",
+      "season": "Yüksək Sezon",
+      "ourRate": 280,
+      "competitor1": 295,
+      "competitor2": 285,
+      "competitor3": 290,
+      "commission": 12
+    },
+    {
+      "id": 3,
+      "hotel": "Rixos Premium",
+      "roomType": "All Inclusive",
+      "season": "Yüksək Sezon",
+      "ourRate": 450,
+      "competitor1": 480,
+      "competitor2": 465,
+      "competitor3": 470,
+      "commission": 15
+    },
+    {
+      "id": 4,
+      "hotel": "Marriott Tbilisi",
+      "roomType": "Standard",
+      "season": "Aşağı Sezon",
+      "ourRate": 120,
+      "competitor1": 115,
+      "competitor2": 125,
+      "competitor3": 118,
+      "commission": 10
+    },
+    {
+      "id": 5,
+      "hotel": "JW Marriott Dubai",
+      "roomType": "Suite",
+      "season": "Yüksək Sezon",
+      "ourRate": 650,
+      "competitor1": 680,
+      "competitor2": 660,
+      "competitor3": 675,
+      "commission": 14
+    },
+    {
+      "id": 6,
+      "hotel": "Four Seasons Paris",
+      "roomType": "Deluxe",
+      "season": "Orta Sezon",
+      "ourRate": 520,
+      "competitor1": 510,
+      "competitor2": 530,
+      "competitor3": 525,
+      "commission": 11
+    }
+  ],
+  "tasks": [
+    {
+      "id": 2,
+      "title": "X bir shexsin Visa meselesi",
+      "description": "Tecili",
+      "booking": "tb329012",
+      "assignee": "Leyla Məmmədova",
+      "dueDate": "2026-05-02",
+      "priority": "high",
+      "status": "in_progress"
+    }
+  ],
+  "visaApplications": [
+    {
+      "id": "VIS-001",
+      "customer": "kamal tagiyev",
+      "country": "Yunanistan",
+      "type": "Business",
+      "submittedDate": "2026-05-01",
+      "appointmentDate": "2026-05-04",
+      "status": "submitted",
+      "progress": 100,
+      "documents": {
+        "submitted": 6,
+        "required": 6
+      }
+    }
+  ],
+  "documents": []
+}
